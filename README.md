@@ -87,7 +87,7 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 ## Thông tin học viên
 
 - Họ và tên: Đỗ Hồng Vỹ
-- Mã học viên: 2A202604107
+- Mã học viên: 2604107
 - Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
 - Công cụ và model dùng cho Chat App v1 và v2: Chat App độc lập chạy model Gemini Flash (ngày chạy: 2026-12-07)
 
