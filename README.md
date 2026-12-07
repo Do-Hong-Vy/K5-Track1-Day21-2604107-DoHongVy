@@ -86,13 +86,13 @@ Bản 90 phút và cách chia giờ chi tiết: [docs/08-submission.md](docs/08-
 
 ## Thông tin học viên
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Bài đã chọn: A / B / C <!-- Chọn một -->
-- Công cụ và model dùng cho Chat App v1 và v2: <!-- Điền -->
+- Họ và tên: Đỗ Hồng Vỹ
+- Mã học viên: 2A202604107
+- Bài đã chọn: A (Trợ lý đặt vé Nhà xe Đồng Hành)
+- Công cụ và model dùng cho Chat App v1 và v2: Chat App độc lập chạy model Gemini Flash (ngày chạy: 2026-12-07)
 
 ## Ba dòng trả lời sếp
 
-- Kết quả v1: <!-- Điền sau khi chạy -->
-- Kết quả v2: <!-- Điền sau khi chạy -->
-- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: <!-- Điền -->
+- Kết quả v1: Đạt `54,17%` (`13/24` ca `case_pass`; `ok_missing = 66,7%`, `ok_time = 83,3%`, `avg judge_score = 1,42/2,00`) và mắc `3` lỗi nghiêm trọng (`12,50%`: `A04, A15, A17` nhận giờ ngoài lịch chạy) nên chưa đạt Quality Bar (`≥ 85%`, `0` lỗi nghiêm trọng).
+- Kết quả v2: Đạt `95,83%` (`23/24` ca `case_pass`; 7/8 trường đạt `100%`, `ok_intent = 95,8%`; `avg judge_score = 2,00/2,00`; `0` lỗi nghiêm trọng; `0` ca thụt lùi) sau 2 chỉnh sửa trọng tâm: đưa bảng lịch 4 tuyến 8 chuyến + mốc `2026-12-07` và khóa quy tắc `missing` / không từ cấm.
+- Quyết định Ship / Iterate / Revert và lý do theo luật đã chốt: **SHIP `app-v2`** — đạt toàn bộ 4 ngưỡng Quality Bar (`95,83% ≥ 85%`, mọi trường `≥ 95,8% ≥ 90%`, `avg judge_score = 2,00 ≥ 1,50`, `critical = 0%`), tăng `+41,66` điểm % với `0` ca thụt lùi ở nhóm nặng, đồng thời đã thêm `A25–A26` vào `dataset v1.1`.
